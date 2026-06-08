@@ -1,0 +1,28 @@
+# Binaries (anchored to the root: do not ignore the cmd/redq/ folder)
+/redq
+/redq.exe
+/dist/
+
+# Test / coverage artifacts
+*.out
+coverage.*
+*.test
+
+# Secrets & local env
+.env
+.env.local
+*.pem
+*.key
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Go workspace
+go.work
+go.work.sum
+
+# Local project guidance (may contain personal notes) - not versioned for now
+/CLAUDE.md
